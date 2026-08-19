@@ -1,0 +1,79 @@
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     for (int i = 1; i <= 4; i++) {
+//         for (int j = 1; j <= i; j++) {
+//             cout << j;
+//         }
+//         cout << endl;
+//     }
+
+//     return 0;
+// }
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    for (int i = 1; i <= 4; i++) {
+        for (char j = 'a'; j < 'a' + i; j++) {
+            cout << j;
+        }
+        cout << endl;
+    }
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int x=10;
+    if(x>20);
+    system.out.println()
+        cout << endl;
+    }
+
+    return 0;
+}
+
+
+
+# Java
+
+class BankAccount {
+    String accountNumber;
+    String accountHolder;
+    double balance;
+
+    void deposit(double amt) {
+        balance += amt;
+    }
+
+    void withdraw(double amt) {
+        balance -= amt;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        BankAccount a1 = new BankAccount();
+
+        a1.accountHolder = "Jeet";
+        a1.accountNumber = "101";
+        a1.balance = 0;
+
+        a1.deposit(1000);
+        System.out.println(a1.balance);
+
+        a1.withdraw(50);
+        System.out.println(a1.balance);
+    }
+}
+
+
